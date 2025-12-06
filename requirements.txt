@@ -1,0 +1,14 @@
+# Core
+torch==2.9.1
+torchvision==0.24.1
+ultralytics==8.3.23
+
+# CV / preprocessing
+opencv-python==4.9.0.80
+numpy>=1.23.0,<2.0
+PyMuPDF==1.24.11
+albumentations==1.4.21
+
+# Annotation / utilities
+labelme>=5.2.1
+requests>=2.31.0
