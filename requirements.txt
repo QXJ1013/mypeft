@@ -12,3 +12,8 @@ albumentations==1.4.21
 # Annotation / utilities
 labelme>=5.2.1
 requests>=2.31.0
+
+# LoRA fine-tuning (for future use)
+transformers>=4.46.0
+peft>=0.13.0
+accelerate>=1.0.0
